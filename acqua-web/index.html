@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Acqua | Construcción y renovación de piscinas</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <!-- Encabezado principal con portada y botones de acción -->
+  <header class="hero" id="inicio">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <!-- Óvalo central que funciona como bloque visual de marca -->
+      <div class="brand-oval">
+        <h1>ACQUA</h1>
+        <p>Piscinas de Hormigón</p>
+      </div>
+      <h2>Construcción y renovación de piscinas de hormigón en GBA</h2>
+      <div class="main-actions">
+        <a class="btn" href="https://wa.me/5490000000000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="btn btn-secondary" href="#visita">Agendar visita</a>
+        <a class="btn btn-primary" href="#presupuesto">Diseñá tu pileta (presupuesto automático)</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Bloque de servicios ofrecidos -->
+    <section class="section" id="servicios">
+      <h3>Servicios</h3>
+      <div class="services-grid">
+        <article class="service-card"><div class="media media-1"></div><h4>Construcción</h4><p>Diseño y ejecución integral de piscinas de hormigón con terminaciones premium.</p></article>
+        <article class="service-card"><div class="media media-2"></div><h4>Refacción</h4><p>Actualización estética y funcional para renovar tu piscina existente.</p></article>
+        <article class="service-card"><div class="media media-3"></div><h4>Reparación</h4><p>Resolución de fisuras, pérdidas, fallas de instalación y patologías estructurales.</p></article>
+        <article class="service-card"><div class="media media-4"></div><h4>Ampliación</h4><p>Ampliamos medidas y sectores húmedos para mejorar confort y uso familiar.</p></article>
+        <article class="service-card"><div class="media media-5"></div><h4>Detección de pérdidas</h4><p>Diagnóstico profesional con soluciones concretas para evitar daños mayores.</p></article>
+      </div>
+    </section>
+
+    <!-- Condiciones legales y advertencias generales -->
+    <section class="section legal" id="aclaracion-legal">
+      <h3>Aclaración legal</h3>
+      <ul>
+        <li>Validez del presupuesto: estimativo, sujeto a verificación final en obra.</li>
+        <li>Profundidad estándar considerada en el cálculo base.</li>
+        <li>Garantía según alcance contratado y condiciones del terreno.</li>
+        <li>Volquetes a cargo del cliente (no incluidos en presupuesto).</li>
+        <li>Adicional por kilómetro para casos fuera de GBA, salvo que el cliente ofrezca hospedaje y comida.</li>
+      </ul>
+      <h4>Variables que pueden modificar el precio durante el trabajo</h4>
+      <ul>
+        <li>Tipo de suelo</li>
+        <li>Raíces</li>
+        <li>Cañerías</li>
+        <li>Árboles</li>
+        <li>Electricidad</li>
+        <li>Nivelación de terreno</li>
+        <li>Napas</li>
+      </ul>
+    </section>
+
+    <!-- Sección de reserva de visita técnica -->
+    <section class="section visit" id="visita">
+      <h3>Visita técnica</h3>
+      <p>La visita tiene costo y se descuenta si se contrata la obra.</p>
+      <p>Incluye: medición profesional, evaluación del terreno y presupuesto definitivo.</p>
+      <a class="btn btn-primary" href="https://wa.me/5490000000000" target="_blank" rel="noopener noreferrer">Reservar visita</a>
+    </section>
+
+    <!-- Calculadora de presupuesto automático -->
+    <section class="section calculator" id="presupuesto">
+      <h3>Presupuesto automático</h3>
+
+      <!-- Paso 1: forma -->
+      <section class="card">
+        <h4>1) Elegí la forma de la pileta</h4>
+        <div id="shapeSelector" class="shape-grid" role="radiogroup" aria-label="Forma de piscina">
+          <button class="shape-option active" data-shape="Rectangular" type="button"><span>▭</span> Rectangular</button>
+          <button class="shape-option" data-shape="Riñón" type="button"><span>◜◝</span> Riñón</button>
+          <button class="shape-option" data-shape="Circular" type="button"><span>◯</span> Circular</button>
+          <button class="shape-option" data-shape="En L" type="button"><span>⌞</span> En L</button>
+          <button class="shape-option" data-shape="Ovalada" type="button"><span>⬭</span> Ovalada</button>
+        </div>
+      </section>
+
+      <!-- Paso 2: medidas -->
+      <section class="card">
+        <h4>2) Tamaño (hasta 9 x 4 m)</h4>
+        <div class="slider-row">
+          <label for="largo">Largo: <strong><span id="largoValue">6</span> m</strong></label>
+          <input id="largo" type="range" min="3" max="9" value="6" step="0.5" />
+        </div>
+        <div class="slider-row">
+          <label for="ancho">Ancho: <strong><span id="anchoValue">3</span> m</strong></label>
+          <input id="ancho" type="range" min="2" max="4" value="3" step="0.5" />
+        </div>
+      </section>
+
+      <!-- Paso 3: revestimiento -->
+      <section class="card">
+        <h4>3) Revestimiento (uno obligatorio)</h4>
+        <div class="inline-options">
+          <label><input type="radio" name="revestimiento" value="venecitas" checked /> Venecitas (57 m²)</label>
+          <label><input type="radio" name="revestimiento" value="pintura" /> Pintura (20 lt)</label>
+        </div>
+      </section>
+
+      <!-- Paso 4: extras -->
+      <section class="card">
+        <h4>4) Extras opcionales</h4>
+        <div class="extra-block">
+          <label><input type="checkbox" id="extraPlaya" /> Playa húmeda externa</label>
+          <div class="nested" id="extraPlayaOptions" hidden>
+            <label for="playaM2">m² adicionales: <span id="playaM2Value">6</span></label>
+            <input id="playaM2" type="range" min="1" max="30" step="0.5" value="6" />
+          </div>
+        </div>
+        <div class="extra-block">
+          <label><input type="checkbox" id="extraCascada" /> Cascada</label>
+          <div class="nested" id="extraCascadaOptions" hidden>
+            <label for="cascadaM2">m²: <span id="cascadaM2Value">3</span></label>
+            <input id="cascadaM2" type="range" min="1" max="20" step="0.5" value="3" />
+          </div>
+        </div>
+        <div class="extra-block">
+          <label><input type="checkbox" id="extraSolarium" /> Solarium</label>
+          <div class="nested" id="extraSolariumOptions" hidden>
+            <label for="solariumM2">m²: <span id="solariumM2Value">12</span></label>
+            <input id="solariumM2" type="range" min="2" max="100" step="1" value="12" />
+          </div>
+        </div>
+        <div class="extra-block">
+          <label><input type="checkbox" id="extraGuarda" /> Guarda perimetral</label>
+          <div class="nested" id="extraGuardaOptions" hidden>
+            <label for="guardaMl">Metros lineales: <span id="guardaMlValue">18</span> m</label>
+            <input id="guardaMl" type="range" min="5" max="120" step="1" value="18" />
+            <label for="guardaAncho">Ancho (17 a 24 cm)</label>
+            <select id="guardaAncho"></select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Paso 5: aceptación legal -->
+      <section class="card legal-mandatory">
+        <h4>5) Confirmación legal obligatoria</h4>
+        <p>Este presupuesto es estimado. El precio final puede variar según condiciones reales del terreno y de obra.</p>
+        <label class="accept-row">
+          <input id="acceptLegal" type="checkbox" /> Entiendo que es un presupuesto estimado
+        </label>
+      </section>
+
+      <button id="calculateBtn" class="btn btn-primary full" type="button">Calcular presupuesto</button>
+
+      <!-- Salida final de la calculadora -->
+      <section id="result" class="card result" hidden>
+        <h4>Resultado estimado</h4>
+        <p><strong>Forma:</strong> <span id="resForma"></span></p>
+        <p><strong>Largo:</strong> <span id="resLargo"></span> m</p>
+        <p><strong>Ancho:</strong> <span id="resAncho"></span> m</p>
+        <p><strong>Área calculada:</strong> <span id="resArea"></span> m²</p>
+        <p><strong>Sistemas de filtrado:</strong> <span id="resFiltros"></span></p>
+        <div>
+          <strong>Detalle de agregados:</strong>
+          <ul id="resDetalle"></ul>
+        </div>
+        <p class="price"><strong>Precio estimado:</strong> <span id="resPrecio"></span></p>
+      </section>
+    </section>
+
+    <!-- Sección de preguntas frecuentes -->
+    <section class="section" id="faq">
+      <h3>Preguntas frecuentes</h3>
+      <div class="faq-grid">
+        <details><summary>¿Cuánto demora la construcción?</summary><p>Depende del tamaño y complejidad. La base considera 14 días laborales sin lluvia.</p></details>
+        <details><summary>¿Qué incluye el precio?</summary><p>Materiales base, mano de obra, filtrado según superficie, revestimiento y extras seleccionados.</p></details>
+        <details><summary>¿Se puede financiar?</summary><p>Sí, evaluamos planes según anticipo y etapas de obra.</p></details>
+        <details><summary>¿Qué pasa si el suelo es inestable?</summary><p>Se pueden requerir refuerzos estructurales con costo adicional.</p></details>
+        <details><summary>¿El presupuesto online es definitivo?</summary><p>No. Es una estimación inicial hasta realizar visita técnica.</p></details>
+        <details><summary>¿Cuánto cuesta mantener una piscina?</summary><p>Varía según tamaño, uso y tratamiento. Te asesoramos con un plan mensual.</p></details>
+      </div>
+    </section>
+
+    <!-- Testimonios de clientes -->
+    <section class="section" id="opiniones">
+      <h3>Opiniones de los clientes</h3>
+      <div class="reviews-grid">
+        <blockquote>"Excelente trabajo y tiempos cumplidos."</blockquote>
+        <blockquote>"Nos guiaron en todo el proceso, muy recomendables."</blockquote>
+        <blockquote>"La piscina quedó mejor de lo que imaginábamos."</blockquote>
+      </div>
+    </section>
+
+    <!-- Carrusel simple para fotos y videos -->
+    <section class="section" id="galeria">
+      <h3>Fotos y videos</h3>
+      <div class="carousel">
+        <div class="carousel-item">Proyecto 1</div>
+        <div class="carousel-item">Proyecto 2</div>
+        <div class="carousel-item">Proyecto 3</div>
+        <div class="carousel-item">Proyecto 4</div>
+      </div>
+    </section>
+
+    <!-- Enlaces de contacto -->
+    <section class="section" id="contacto">
+      <h3>Contacto</h3>
+      <div class="contact-links">
+        <a href="#">Instagram</a>
+        <a href="mailto:info@acqua.com">Correo electrónico</a>
+        <a href="#">Facebook</a>
+        <a href="https://wa.me/5490000000000" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
